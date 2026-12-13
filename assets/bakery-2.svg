@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FDFBF7"/>
+      <stop offset="1" stop-color="#C5E3F6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.38" r="0.6">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect width="800" height="1000" fill="url(#glow)"/>
+  <rect x="16" y="16" width="768" height="968" fill="none" stroke="#C09B3F" stroke-width="1.4" opacity="0.5"/>
+  <rect x="24" y="24" width="752" height="952" fill="none" stroke="#C09B3F" stroke-width="0.8" opacity="0.3"/>
+<g transform="translate(400 560) scale(1.9)">
+    <path d="M-92 44 C -96 -14 -56 -46 0 -46 C 56 -46 96 -14 92 44 Z" fill="#FDFBF7" stroke="#C09B3F" stroke-width="2.6"/>
+    <path d="M-50 -14 L-34 -34 M-14 -24 L2 -44 M22 -18 L38 -38" stroke="#C09B3F" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+    <path d="M-92 44 L92 44" stroke="#C09B3F" stroke-width="2.6"/>
+    <g transform="translate(58 -44)"><ellipse cx="0" cy="-12.4" rx="7.2" ry="11.0" transform="rotate(0)" fill="#F6C6D0" stroke="#C09B3F" stroke-width="2.4"/><ellipse cx="0" cy="-12.4" rx="7.2" ry="11.0" transform="rotate(60)" fill="#F6C6D0" stroke="#C09B3F" stroke-width="2.4"/><ellipse cx="0" cy="-12.4" rx="7.2" ry="11.0" transform="rotate(120)" fill="#F6C6D0" stroke="#C09B3F" stroke-width="2.4"/><ellipse cx="0" cy="-12.4" rx="7.2" ry="11.0" transform="rotate(180)" fill="#F6C6D0" stroke="#C09B3F" stroke-width="2.4"/><ellipse cx="0" cy="-12.4" rx="7.2" ry="11.0" transform="rotate(240)" fill="#F6C6D0" stroke="#C09B3F" stroke-width="2.4"/><ellipse cx="0" cy="-12.4" rx="7.2" ry="11.0" transform="rotate(300)" fill="#F6C6D0" stroke="#C09B3F" stroke-width="2.4"/><circle r="5.2" fill="#C09B3F"/></g>
+    <g transform="translate(-64 -34) rotate(-30)"><path d="M0 0 C 14 -14 14 -30 0 -40 C -14 -30 -14 -14 0 0 Z" fill="#C5E3F6" stroke="#C09B3F" stroke-width="2.2"/><path d="M0 0 L0 -40" stroke="#C09B3F" stroke-width="1.4" fill="none" opacity=".7"/></g>
+  </g>
+     <g transform="translate(400 830) scale(1.6)">
+    <path d="M-78 24 C -66 -30 -26 -54 0 -54 C 26 -54 66 -30 78 24 C 56 8 34 0 0 0 C -34 0 -56 8 -78 24 Z" fill="#FDFBF7" stroke="#C09B3F" stroke-width="2.6"/>
+    <path d="M-40 -6 C -34 -30 -22 -44 -14 -50 M0 -8 L0 -54 M40 -6 C 34 -30 22 -44 14 -50" stroke="#C09B3F" stroke-width="1.8" fill="none" opacity=".75"/>
+    <g transform="translate(0 -76)"><ellipse cx="0" cy="-12.4" rx="7.2" ry="11.0" transform="rotate(0)" fill="#EFA9B8" stroke="#C09B3F" stroke-width="2.4"/><ellipse cx="0" cy="-12.4" rx="7.2" ry="11.0" transform="rotate(60)" fill="#EFA9B8" stroke="#C09B3F" stroke-width="2.4"/><ellipse cx="0" cy="-12.4" rx="7.2" ry="11.0" transform="rotate(120)" fill="#EFA9B8" stroke="#C09B3F" stroke-width="2.4"/><ellipse cx="0" cy="-12.4" rx="7.2" ry="11.0" transform="rotate(180)" fill="#EFA9B8" stroke="#C09B3F" stroke-width="2.4"/><ellipse cx="0" cy="-12.4" rx="7.2" ry="11.0" transform="rotate(240)" fill="#EFA9B8" stroke="#C09B3F" stroke-width="2.4"/><ellipse cx="0" cy="-12.4" rx="7.2" ry="11.0" transform="rotate(300)" fill="#EFA9B8" stroke="#C09B3F" stroke-width="2.4"/><circle r="5.2" fill="#C09B3F"/></g>
+  </g>
+  <text x="400" y="946" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="21" letter-spacing="5" fill="#C09B3F" opacity="0.95">ARTISAN BAKES</text>
+</svg>
